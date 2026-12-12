@@ -48,4 +48,4 @@ Calculator/
 4. Open http://localhost:8080/Calculator/
 
 ## Screenshot
-jsp-servlet-calculator/calculator-screenshot.png
+- See calculator-screenshot.png
